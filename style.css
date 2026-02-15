@@ -1,0 +1,191 @@
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/*************** fonts *********************/
+@font-face {
+  font-family: "Montserrat";
+  src: url("fonts/montserrat-light-webfont.woff2") format("woff2"),
+       url("fonts/montserrat-light-webfont.woff") format("woff");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+nav ul {
+  font-family: "Montserrat", sans-serif;
+  justify-content: space-between;
+  align-content: space-between;
+  font-weight: 300;
+}
+
+a:hover {
+  color: rgb(67, 78, 58);
+}
+
+nav ul li a {
+  text-decoration: none;
+  font-size: 1.1rem;
+  color: brown;
+}
+
+a.btn {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  display: inline;
+  color: brown;
+  background-color: whitesmoke;
+  text-decoration: none;
+  padding: 1em;
+  border-radius: 0.5em;
+  box-shadow: 5px 5px 5px darkred;
+}
+
+.forside {
+  margin-top: 0em;
+  margin-right: 0em;
+  margin-bottom: 2.5em;
+  margin-left: 0em;
+}
+
+figure {
+  margin-top: 1em;
+  margin-right: 1em;
+  margin-bottom: 1.5em;
+  margin-left: 0.5em;
+}
+
+a.btn:hover {
+  background-color: rgb(102, 164, 202);
+}
+
+body {
+  background-color: #f3eed9;
+}
+h1 {
+  color: #74070e;
+  text-shadow: 5px 5px 5px darkred;
+  font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: italic;
+}
+p {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+}
+h2 {
+  color: #74070e;
+  font-family: "Montserrat", sans-serif;
+  text-shadow: 5px 5px 5px darkred;
+  font-weight: 300;
+}
+h3 {
+  font-family: "Montserrat", sans-serif;
+  color: #74070e;
+  font-weight: 300;
+}
+dl {
+  font-family: "Montserrat", sans-serif;
+  color: rgb(102, 164, 202);
+}
+.linkos {
+  color: rgb(102, 164, 202);
+}
+.dt1 {
+  display: inline-block;
+  background-color: #74070e;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  font-weight: bolder;
+}
+.dt2 {
+  display: inline-block;
+  background-color: #74070e;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  font-weight: bolder;
+}
+.dt3 {
+  display: inline-block;
+  background-color: #74070e;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  font-weight: bolder;
+}
+.dt4 {
+  display: inline-block;
+  background-color: #74070e;
+  padding: 0.5em;
+  border-radius: 0.5em;
+  font-weight: bolder;
+}
+
+footer {
+  font-family: "Montserrat", sans-serif;
+  text-shadow: 5px 5px 5px rgb(102, 164, 202);
+  text-decoration: dotted;
+  color: rgb(102, 164, 202);
+  font-weight: 300;
+}
+
+section {
+  margin-top: 1em;
+  margin-right: 1em;
+  margin-bottom: 1.5em;
+  margin-left: 0.5em;
+}
+
+/********menu*********/
+header {
+  position: sticky;
+  top: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 16px 20px;
+  background: rgb(102, 164, 202);
+  box-shadow: 0 10px 10px rgb(6, 96, 126);
+  gap: 16px;
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+  display: block;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  gap: 14px;     
+  flex-wrap: wrap; 
+  margin: 0;
+  padding: 0;
+  justify-content: flex-end;
+}
+
+.menu a {
+  display: block;
+  padding: 8px 10px;
+  text-decoration: none;
+  color: brown;
+}
+
+.menu a:hover {
+  color: brown;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .menu {
+    justify-content: flex-start;
+  }
+}
